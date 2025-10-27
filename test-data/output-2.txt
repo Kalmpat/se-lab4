@@ -1,0 +1,2 @@
+SUCCESS # GT4500 creation succeeded
+FAIL # TORPEDO, SINGLE fails due to fail rate

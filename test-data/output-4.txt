@@ -1,0 +1,3 @@
+SUCCESS  # GT4500 creation succeeded
+SUCCESS  # ALL fired successfully (primary only, secondary empty)
+FAIL     # SINGLE fails because no torpedoes left
