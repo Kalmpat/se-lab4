@@ -1,0 +1,3 @@
+# SINGLE mode where first store fails, second available
+GT4500,2,1,2,0
+TORPEDO,SINGLE
