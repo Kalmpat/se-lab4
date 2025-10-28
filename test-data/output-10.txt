@@ -1,0 +1,5 @@
+SUCCESS  # GT4500 creation succeeded
+SUCCESS  # first SINGLE (primary)
+SUCCESS  # second SINGLE (secondary)
+SUCCESS  # third SINGLE (primary)
+SUCCESS  # fourth SINGLE (secondary)

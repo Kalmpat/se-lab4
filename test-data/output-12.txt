@@ -1,0 +1,2 @@
+SUCCESS  # GT4500 creation succeeded
+FAIL     # primary failed, ship does not try secondary in same turn

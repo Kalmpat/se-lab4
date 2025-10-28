@@ -1,0 +1,2 @@
+SUCCESS  # GT4500 creation succeeded
+Unknown firing mode: 'FIRE'  # unknown firing mode error message

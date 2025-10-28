@@ -1,0 +1,3 @@
+# ALL firing mode with both stores faulty
+GT4500,2,1,2,1
+TORPEDO,ALL

@@ -1,0 +1,1 @@
+No ship has been initialized  # SINGLE fails because no ship exists

@@ -1,0 +1,3 @@
+SUCCESS #  GT4500 creation succeeded
+FAIL #  TORPEDO TORPEDO,SINGLE should fail because no torpedoes available
+

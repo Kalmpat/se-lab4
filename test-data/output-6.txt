@@ -1,0 +1,5 @@
+SUCCESS  # GT4500 creation succeeded
+FAIL     # first SINGLE fails (primary faulty)
+SUCCESS  # second SINGLE fires from secondary
+FAIL     # third SINGLE fails (primary faulty)
+SUCCESS  # fourth SINGLE fires from secondary
